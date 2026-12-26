@@ -17,7 +17,7 @@
 </p>
 
 **Mario Kart DS**
-> In the Titlescreen
+> Mission 1-7: DK drives 'Standard DK'
 ## Latest archievements
 | Icon | Description | Date | Game |
 | - | - | - | - |
