@@ -2,7 +2,7 @@
 <img src="header.png">
 </p>
 
-<img src="https://api.visitorbadge.io/api/combined?path=https%3A%2F%2Fgithub.com%2FCryZo&label=Profile%20views%20(total%20%2F%20today)&countColor=%23ba68c8&style=flat" /><a href="https://retroachievements.org/user/CryZo"><img src="https://img.shields.io/badge/Retro_Archievements-1545-00C647" /></a><img src="https://img.shields.io/badge/TypeScript-3370B3" /><img src="https://img.shields.io/badge/Tailwind_CSS-35BEF8" /><img src="https://img.shields.io/badge/Vue.js-3AA676" /><img src="https://img.shields.io/badge/I_hate-WordPress-white?labelColor=ffffff&color=21759A" />
+<img src="https://api.visitorbadge.io/api/combined?path=https%3A%2F%2Fgithub.com%2FCryZo&label=Profile%20views%20(total%20%2F%20today)&countColor=%23ba68c8&style=flat" /><a href="https://retroachievements.org/user/CryZo"><img src="https://img.shields.io/badge/Retro_Archievements-1560-00C647" /></a><img src="https://img.shields.io/badge/TypeScript-3370B3" /><img src="https://img.shields.io/badge/Tailwind_CSS-35BEF8" /><img src="https://img.shields.io/badge/Vue.js-3AA676" /><img src="https://img.shields.io/badge/I_hate-WordPress-white?labelColor=ffffff&color=21759A" />
 # Last contributions
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="dist/github-snake-dark.svg" />
@@ -13,14 +13,19 @@
 # Retroarchievements
 ## Last Played
 <p align="center">
-<img alt='Tetris' src='https://retroachievements.org/Images/068392.png'>
+<img alt='Super Mario Land' src='https://retroachievements.org/Images/024327.png'>
 </p>
 
-**Tetris**
-> Stacking Tetrominoes | Score:7,816
+**Super Mario Land**
+> World 1-2 • Normal Mode • 2 Lives • Score 013490
 ## Latest archievements
 | Icon | Description | Date | Game |
 | - | - | - | - |
+| <img src='https://retroachievements.org/Badge/372932.png'> | **Weaponized Balls** <br> Grab a Superball Flower from an item box and obtain the Superball ability | 2026-12-27 03:45:21 | <p align='center'><img height='48px' src='https://retroachievements.org/Images/143292.png'><br>Super Mario Land</p> |
+| <img src='https://retroachievements.org/Badge/372931.png'> | **Mushroom Man** <br> Grab a mushroom | 2026-12-27 03:44:52 | <p align='center'><img height='48px' src='https://retroachievements.org/Images/143292.png'><br>Super Mario Land</p> |
+| <img src='https://retroachievements.org/Badge/487250.png'> | **Tetris Regular** <br> Score 40,000 points in Game Type A | 2026-12-27 03:38:23 | <p align='center'><img height='48px' src='https://retroachievements.org/Images/109629.png'><br>Tetris</p> |
+| <img src='https://retroachievements.org/Badge/487253.png'> | **Line 'Em Up** <br> Clear 50 lines in Game Type A | 2026-12-27 03:36:37 | <p align='center'><img height='48px' src='https://retroachievements.org/Images/109629.png'><br>Tetris</p> |
+| <img src='https://retroachievements.org/Badge/487249.png'> | **Tetris Newbie** <br> Score 20,000 points in Game Type A | 2026-12-27 03:36:25 | <p align='center'><img height='48px' src='https://retroachievements.org/Images/109629.png'><br>Tetris</p> |
 | <img src='https://retroachievements.org/Badge/304045.png'> | **Banana 50cc (3 star) ** <br> Complete Banana cup on 50 cc with 3 star rank | 2026-12-27 01:21:59 | <p align='center'><img height='48px' src='https://retroachievements.org/Images/072928.png'><br>Mario Kart DS</p> |
 | <img src='https://retroachievements.org/Badge/361894.png'> | **Cataloging Horrors** <br> Complete Level 3: Terror in Aisle Five. | 2026-12-26 13:37:12 | <p align='center'><img height='48px' src='https://retroachievements.org/Images/043812.png'><br>Zombies Ate My Neighbors</p> |
 | <img src='https://retroachievements.org/Badge/361941.png'> | **Wet Zombie Party** <br> Fire the Squirt Gun 100 times. | 2026-12-26 13:34:32 | <p align='center'><img height='48px' src='https://retroachievements.org/Images/043812.png'><br>Zombies Ate My Neighbors</p> |
