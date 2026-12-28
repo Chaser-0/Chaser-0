@@ -17,7 +17,7 @@
 </p>
 
 **Mario Kart DS**
-> Grand Prix: Dry Bones drives 'Dry Bomber' on 'SNES Choco Island 2' - 150cc  Lightning Cup
+> Grand Prix: Waluigi drives 'Gold Mantis' on '' - 50cc  Mushroom Cup
 ## Latest archievements
 | Icon | Description | Date | Game |
 | - | - | - | - |
