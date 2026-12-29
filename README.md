@@ -17,7 +17,7 @@
 </p>
 
 **Mario Kart DS**
-> Grand Prix: Waluigi drives 'Gold Mantis' on '' - 50cc  Mushroom Cup
+> Grand Prix: Dry Bones drives 'Dry Bomber' on 'Airship Fortress' - 150cc  Star Cup
 ## Latest archievements
 | Icon | Description | Date | Game |
 | - | - | - | - |
