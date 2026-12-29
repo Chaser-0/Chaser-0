@@ -17,7 +17,7 @@
 </p>
 
 **Mario Kart DS**
-> Grand Prix: Dry Bones drives 'Dry Bomber' on 'Airship Fortress' - 150cc  Star Cup
+> Grand Prix: Dry Bones drives 'Dry Bomber' on 'GCN Luigi Circuit' - 150cc  Shell Cup
 ## Latest archievements
 | Icon | Description | Date | Game |
 | - | - | - | - |
